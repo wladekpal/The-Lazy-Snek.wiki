@@ -9,7 +9,7 @@ można eksportować oraz importować z pliku, dzięki czemu użytkownicy będą 
 udostępniać innym tworzone przez siebie poziomy.
 
 # Grupy użytkowników
-Gracze – przechodzący poziomy gry
+Gracze – przechodzący poziomy gry  
 Twórcy poziomów – tworzący niestandardowe poziomy za pomocą udostępnianego w grze edytora
 
 # Funkcjonalności
@@ -47,6 +47,6 @@ Projekt zostanie napisany przy pomocy języka Python (kod źródłowy oraz testy
 za rozgrywkę wykorzystana zostanie biblioteka Pygame.
 
 # Narzędzia
-Repozytorium kodu: Github
-Continous Integration: Github Actions
+Repozytorium kodu: Github  
+Continous Integration: Github Actions  
 Issue Tracker + Backlog: projekt na Github
