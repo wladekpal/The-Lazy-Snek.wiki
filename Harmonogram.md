@@ -35,4 +35,5 @@ utworzonych w edytorze poziomów.
 niestandardowymi poziomami w menu (wyświetlanie ich w dostępnych poziomach po
 utworzeniu w edytorze/zaimportowaniu, usuwanie).
 * Przykładowy test e2e.
+* Instalator gry
 * Prezentacja.
