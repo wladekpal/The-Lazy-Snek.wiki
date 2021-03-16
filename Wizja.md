@@ -36,7 +36,7 @@ możliwością cofania.
     2. Eksplorator plików, pozwalający wybrać plik, z którego importowany jest poziom bądź folder, do
 którego będzie eksportowany.
 5. **Edytor poziomów**
-    1. Możliwość utworzenia planszy o wybranym kształcie.
+    1. Możliwość utworzenia planszy o wybranym kształcie i rozstawieniu bloków.
     2. Dodanie bloków dostępnych przechodzącemu poziom z puli istniejących w grze bloków.
     3. Zapisywanie utworzonego poziomu.
 6. **Instalator gry, umożliwiający instalację z pobranego pliku bez dodatkowych wymagań.**
