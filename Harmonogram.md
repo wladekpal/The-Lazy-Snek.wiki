@@ -1,4 +1,4 @@
-**Sprint 1 (16 marca – 5 kwietnia)**
+**Sprint 1 (16 marca – 5 kwietnia)**  
 * Wyświetlanie planszy z przykładowym, rozwiązanym już poziomem.
 * Implementacja reprezentacji bloków i odpowiadających im mechanik, dodanie kilku
 przykładowych mechanik.
@@ -6,11 +6,13 @@ przykładowych mechanik.
 przycisków pozwalających na: rozpoczynanie symulacji oraz jej zatrzymywanie, wznawianie,
 restartowanie, przerywanie.
 * Zapisywanie i odczytywanie poziomów z pliku.
-**Sprint 2 (6 kwietnia – 12 kwietnia)**
+
+**Sprint 2 (6 kwietnia – 12 kwietnia)**   
 * Wyświetlanie dostępnych w poziomie bloków oraz możliwość przeciągania ich w wybrane
 miejsce planszy.
 * Odtwarzanie poziomu step-by-step.
 * Wymagania niefunkcjonalne.
+
 **Sprint 3 (13 kwietnia – 26 kwietnia)**
 * Utworzenie głównego menu i jego wyświetlanie po uruchomieniu gry.
 * Dodanie do menu możliwości wyboru poziomu.
