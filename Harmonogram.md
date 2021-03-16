@@ -30,7 +30,7 @@ do puli bloków udostępnianej w poziomie bloki dostępne w grze.
 * Dodanie eksploratora plików i możliwości zapisywania przy jego pomocy poziomów
 utworzonych w edytorze poziomów.
 
-**Sprint 6 (18 maja – 30 maja)**
+**Sprint 6 (18 maja – 31 maja)**
 * Dodanie do menu możliwości importowania i eksportowania poziomów z plików, zarządzanie
 niestandardowymi poziomami w menu (wyświetlanie ich w dostępnych poziomach po
 utworzeniu w edytorze/zaimportowaniu, usuwanie).
