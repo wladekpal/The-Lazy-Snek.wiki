@@ -18,15 +18,18 @@ miejsce planszy.
 * Dodanie do menu możliwości wyboru poziomu.
 * Dodanie do gry reszty bloków oraz odpowiadających im mechanik.
 * Architektura.
+
 **Sprint 4 (27 kwietnia – 3 maja)**
 * Dodanie do gry wszystkich udostępnianych w niej poziomów.
 * Dodanie dodatkowego okna menu wyświetlanego w każdym poziomie, pozwalającego wyjść
 z aktualnie przechodzonego poziomu, wybrać inny poziom, wrócić do głównego menu.
+
 **Sprint 5 (4 maja – 17 maja)**
 * Stworzenie edytora poziomów, pozwalającego tworzyć planszę o wybranym kształcie, dodać
 do puli bloków udostępnianej w poziomie bloki dostępne w grze.
 * Dodanie eksploratora plików i możliwości zapisywania przy jego pomocy poziomów
 utworzonych w edytorze poziomów.
+
 **Sprint 6 (18 maja – 30 maja)**
 * Dodanie do menu możliwości importowania i eksportowania poziomów z plików, zarządzanie
 niestandardowymi poziomami w menu (wyświetlanie ich w dostępnych poziomach po
