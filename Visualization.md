@@ -1,1 +1,1 @@
-[[images/'Placement of level elements'.png]]
+[[images/level.png]]
