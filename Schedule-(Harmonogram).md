@@ -1,3 +1,11 @@
+**Sprint 1 (16 March – 5 April)**  
+* Displaying one, solved example level.
+* Block representation implementation with corresponding mechanics, adding a few example mechanics.
+* Implementing snake movement and level simulation with buttons allowing for: starting, stoping, resetting, ending and resuming simulation.
+* Writing and reading levels from files.
+
+***
+
 **Sprint 1 (16 marca – 5 kwietnia)**  
 * Wyświetlanie planszy z przykładowym, rozwiązanym już poziomem.
 * Implementacja reprezentacji bloków i odpowiadających im mechanik, dodanie kilku
