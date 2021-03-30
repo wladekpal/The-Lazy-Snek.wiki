@@ -1,8 +1,9 @@
 # Welcome to the The-Lazy-Snek wiki!
-## [Project schedule](wiki/Wizja)
-## [[Project Vision | wiki/Wizja]]
+## [[Project schedule | Schedule (Harmonogram)]]
+## [[Project Vision | Wizja]]
 ## Documentation
-* [Level representation](https://github.com/wladekpal/The-Lazy-Snek.wiki.git)
+* [[Level representation | Level representation]]
+* [[UI in level visualization | Visualization]]
 
 
 
