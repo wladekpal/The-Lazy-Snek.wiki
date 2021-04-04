@@ -1,4 +1,4 @@
-Block is an abstract class that represents any block that can be placed on engine.field.Field type object.
+Block is an abstract class representing any block that can be placed on engine.field.Field type object.
 
 ## Properties
 * `field` - an engine.field.Field type object that block is placed on. Initially `None`.
