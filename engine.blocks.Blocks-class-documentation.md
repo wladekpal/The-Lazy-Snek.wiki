@@ -5,5 +5,6 @@ Block is an abstract class that represents any block that can be placed on engin
 * `is_alive` - logical value
 * `displayed_texture` - pygame.image type object that block uses to display itself.
 * `displayed_side_length` - side length of displayed_texture
+
 Note: displayed_texture and displayed_side_length are used to cache informations about last time that
 block was displayed on screen. `displayed_texture`
