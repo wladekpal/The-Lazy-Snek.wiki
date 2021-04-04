@@ -1,0 +1,7 @@
+Block is an abstract class that represents any block that can be placed on engine.field.Field type object.
+
+Properties
+* field - an engine.field.Field type object that block is placed on. Initially `None`.
+* is_alive - logical value
+* displayed_texture - pygame.image type object that block uses to display itself.
+* displayed_side_length - leng
