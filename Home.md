@@ -7,7 +7,7 @@
     * [[engine.direction | engine.direction documentation]]
     * [[engine.snake | engine.snake documentation]]
     * [[engine.board | engine.board documentation]]
-* ### gameplay module documentation
+* ### [[gameplay module documentation | Gameplay documentation]]
     * [[gameplay.simulation | gameplay.simulation documentation]]
     * [[gameplay.button| gameplay.button documentation]]
     * [[gameplay.level_view | gameplay.level_view documentation]]
