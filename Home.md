@@ -2,7 +2,12 @@
 ## [[Project schedule | Schedule (Harmonogram)]]
 ## [[Project Vision | Wizja]]
 ## Documentation
-* ### [[Engine documentation | Engine documentation ]]
+* ### [[engine module documentation | Engine documentation ]]
+    * [[engine.blocks | engine.blocks documentation]]
+    * [[engine.direction | engine.direction documentation]]
+    * [[engine.snake | engine.snake documentation]]
+    * [[engine.board | engine.board documentation]]
+* ### [[gameplay module documentation | gameplay documentation ]]
     * [[engine.blocks | engine.blocks documentation]]
     * [[engine.direction | engine.direction documentation]]
     * [[engine.snake | engine.snake documentation]]
