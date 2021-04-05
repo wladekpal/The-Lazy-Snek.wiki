@@ -13,6 +13,3 @@ Divides the frame equally between every field. Executes self_draw method on ever
 
 ## request_field(position)
 Returns the field that is under the position, which is the pair (x, y). If value of x or y is out of range `OutOfRange` is raised. If under pair (x, y) is None, then `NotExisitingField` is raised.
-
-## make_tick()
-Executes make_tick method on every field that is not None.
