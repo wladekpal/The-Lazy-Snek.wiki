@@ -1,4 +1,4 @@
-# `engine.blocks.Block`
+# engine.blocks.Block
 Block is an abstract class representing any block that can be placed on engine.field.Field type object.
 
 ## Properties
@@ -13,14 +13,14 @@ block was displayed on screen. `displayed_texture` is a scaled version of a `pyg
 ## constructor
 Takes no arguments. Sets `field`, `displayed_texture` and `displayed_side_length` as `None`. Sets `is_alive` as `True`.
 
-## `texture()`
+## texture()
 Static and abstract method. Implementation should return squared-size `pygame.image` type object that will be displayed as block representation. Loaded image can be partially transparent.
 
-## `interact_with_snake(snake)`
+## interact_with_snake(snake)
 Abstract method. Implementation should modify `snake` in a way block's mechanics would interract with snake entering field the block is placed on.
 * `snake` - `engine.snake.Snake` type object modified by interraction with block.
 
-## `self_draw(frame, position, side_length)`
+## self_draw(frame, position, side_length)
 Draws texture representing block into `frame`, with the top-left corner placed at `position` and scales the texture side to `side_length`.
 * `frame` - `pygame.Surface` type object
 * `position` - two integer tuple representing position of displayed block's top-left corner on `frame`
@@ -29,13 +29,13 @@ Draws texture representing block into `frame`, with the top-left corner placed a
 # engine.blocks.Flat
 Abstract class inheriting from `engine.blocks.Block`. Represents flat block that can be placed on field. Only one flat block should be placed on a single field at a time. It's possible for convex block or snake to enter field that flat block is placed on. Flat block can't be moved from a field, but can modify its internal state by interraction with snake or convex block that enters the same field.
 
-## `interract_with_convex(convex)`
+## interract_with_convex(convex)
 Abstract method. Implementation should modify `convex` in a way block's mechanics would interract with any convex block entering field the flat block is placed on.
 * `convex` - `engine.blocks.Convex` type object modified by interraction with flat block.
 
-# `engine.blocks.Convex`
+# engine.blocks.Convex
 Abstract class inheriting from `engine.blocks.Block`. Represents convex block that can be placed on field. Only one convex block should be placed on a single field at a time.
 
-## `check_move(direction)`
+## check_move(direction)
 Checks if block can be moved by another convex block or snake from given direction.
 
