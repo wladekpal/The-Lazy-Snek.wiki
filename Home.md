@@ -7,11 +7,10 @@
     * [[engine.direction | engine.direction documentation]]
     * [[engine.snake | engine.snake documentation]]
     * [[engine.board | engine.board documentation]]
-* ### [[gameplay module documentation | gameplay documentation ]]
-    * [[engine.blocks | engine.blocks documentation]]
-    * [[engine.direction | engine.direction documentation]]
-    * [[engine.snake | engine.snake documentation]]
-    * [[engine.board | engine.board documentation]]
+* ### gameplay module documentation
+    * [[gameplay.simulation | gameplay.simulation documentation]]
+    * [[gameplay.button| gameplay.button documentation]]
+    * [[gameplay.level_view | gameplay.level_view documentation]]
 * [[Level representation | Level representation]]
 * [[UI in level visualization | Visualization]]
 
