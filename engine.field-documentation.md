@@ -6,7 +6,7 @@ Field class that holds field information, including blocks and snakes located on
 * `flat_layer` - `engine.blocks.Flat` object that is located on field.
 * `convex_layer` - `engine.blocks.Convex` object that is located on field.
 * `snake_layer` - `engine.snake.Snake` object that has it's segment on field.
-* `texture` - `pygame.image` objects holding texture.
+* `texture` - `pygame.image` object holding texture.
 
 ## Constructor 
 Takes `coordinates`. Constructor method, sets class attributes and loads texture.
