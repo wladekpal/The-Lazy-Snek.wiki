@@ -22,7 +22,7 @@ Method used to determine the orientation of a segment based on it's neighbours l
 Method used to return the correct texture for given segment, the texture can be rotated in wrong way.
 
 ## draw_segment(frame, draw_coords, side_length, segment_coords)
-Method used to draw given segment on `pygame.frame` object. It takes pygame frame, coordinates to draw segment to, length of drawn segment and coordinates of segment on board. If segment is not present in snake it will raise `SegmentNotInSnake`.
+Method used to draw given segment on `pygame.frame` object. It takes pygame frame, coordinates to draw segment to, length of drawn segment and coordinates of segment on board. If segment is not present in snake it will raise `engine.snake.SegmentNotInSnake`.
 
 ## move()
 Method used to move the snake according to `direction` attribute. The method first checks whether the `engine.field.Field` can be moved to, if not snake is destroyed. Then snake segments are moved, and if `grow_at_next_move` attribute is set to `True` the snake grows. Finally snake informs `Field`, about the move.
