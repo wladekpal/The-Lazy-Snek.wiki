@@ -33,6 +33,8 @@ Abstract class inheriting from `engine.blocks.Block`. Represents flat block that
 Abstract method. Implementation should modify `convex` in a way block's mechanics would interract with any convex block entering field the flat block is placed on.
 * `convex` - `engine.blocks.Convex` type object modified by interraction with flat block.
 
+***
+
 # engine.blocks.Convex
 Abstract class inheriting from `engine.blocks.Block`. Represents convex block that can be placed on field. Only one convex block should be placed on a single field at a time.
 
