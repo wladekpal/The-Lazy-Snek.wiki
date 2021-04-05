@@ -42,3 +42,26 @@ Abstract class inheriting from `engine.blocks.Block`. Represents convex block th
 
 ## check_move(direction)
 Checks if block can be moved by another convex block or snake from given direction.
+
+***
+
+# engine.blocks.Wall
+Wall inherits from `engine.blocks.Convex` class and represents an immovable object. When snake tries to enter a wall it dies. No object can be pushed into the wall.
+* `check_move(direction)` - This method allways retruns `False`, since nothing can enter a wall.
+* `move()` - This method raises `engine.blocks.WallInteractionError` since calling this method means that some object tried to enter a Wall without using `check_move()` first.
+* ` interact_with_snake(snake)` - This method raises `engine.blocks.WallInteractionError` since calling this method means that some snake tried to enter a Wall without using `check_snake_move()` first.
+* `check_snake_move(direction)` - This method allways retruns `False`, since no snake can enter a wall.
+* `kill()` - This method raises `engine.blocks.WallInteractionError` since Wall cannot be destroyed.
+* `destroy()` - This method raises `engine.blocks.WallInteractionError` since Wall cannot be destroyed.
+
+***
+
+# engine.blocks.TurnLeft
+TurnLeft class inherits from `engine.blocks.Flat` is changes the snake direction to make it turn left.
+* `interact_with_snake(snake)` - This methods changes snake's direction to the left of the current one.
+
+***
+
+# engine.blocks.TurnRight
+TurnRight class inherits from `engine.blocks.Flat` is changes the snake direction to make it turn right.
+* `interact_with_snake(snake)` - This methods changes snake's direction to the right of the current one.
