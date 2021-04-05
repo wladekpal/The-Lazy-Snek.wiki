@@ -3,10 +3,10 @@
 ## [[Project Vision | Wizja]]
 ## Documentation
 * ### [[Engine documentation | Engine documentation ]]
-    * [[engine.blocks documentation | engine.blocks documentation]]
-    * [[engine.direction documentation | engine.direction documentation]]
-    * [[engine.snake documentation | engine.snake documentation]]
-    * [[engine.board documentation | engine.board documentation]]
+    * [[engine.blocks | engine.blocks documentation]]
+    * [[engine.direction | engine.direction documentation]]
+    * [[engine.snake | engine.snake documentation]]
+    * [[engine.board | engine.board documentation]]
 * [[Level representation | Level representation]]
 * [[UI in level visualization | Visualization]]
 
