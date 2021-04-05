@@ -6,6 +6,7 @@
     * [[engine.blocks documentation | engine.blocks documentation]]
     * [[engine.direction documentation | engine.direction documentation]]
     * [[engine.snake documentation | engine.snake documentation]]
+    * [[engine.board documentation | engine.board documentation]]
 * [[Level representation | Level representation]]
 * [[UI in level visualization | Visualization]]
 
