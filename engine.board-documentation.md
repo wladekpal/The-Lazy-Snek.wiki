@@ -3,6 +3,7 @@ Class represents the board, which is the container for the fields in the level.
 
 ## Properties
 * `fields` - matrix that consists of fields
+* `state` - infromation about state of level (unused right now)
 
 ## constructor
 Constructor method takes a matrix of fields. If height or width of matrix is of non-positive value `WrongMatrix` is raised.
