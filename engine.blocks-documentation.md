@@ -26,6 +26,8 @@ Draws texture representing block into `frame`, with the top-left corner placed a
 * `position` - two integer tuple representing position of displayed block's top-left corner on `frame`
 * `side_length` - side length of displayed square-shaped texture
 
+***
+
 # engine.blocks.Flat
 Abstract class inheriting from `engine.blocks.Block`. Represents flat block that can be placed on field. Only one flat block should be placed on a single field at a time. It's possible for convex block or snake to enter field that flat block is placed on. Flat block can't be moved from a field, but can modify its internal state by interraction with snake or convex block that enters the same field.
 
