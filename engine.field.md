@@ -1,5 +1,5 @@
-# engine.snake.Snake
-Snake class keeps track of snake location, state and provides interface for interacting with snake.
+# engine.field.Field
+Field class that holds field information, including blocks and snakes located on it. It also simulates blocks and snakes relocation.
 ## Properties:
 * `coordinates` - coordinate pair holding field location on board.
 * `board` - `engine.board.Board` object that field is located on.
