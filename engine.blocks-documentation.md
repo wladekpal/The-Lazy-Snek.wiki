@@ -42,4 +42,3 @@ Abstract class inheriting from `engine.blocks.Block`. Represents convex block th
 
 ## check_move(direction)
 Checks if block can be moved by another convex block or snake from given direction.
-
