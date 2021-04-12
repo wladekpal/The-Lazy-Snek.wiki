@@ -9,7 +9,7 @@ Container class for blocks used to handle drag and drop feature.
 ## Item(block, level_view, pos, offset, side_lenght)
 All properties, besides `pos` are set by assigning arguments of their name and have role described in `Properties` section. `pos` agument should be cursor position, and `pos` property will be set to displayed block's top left corner, after applying `offset` property values to `pos` argument.
 ## apply_offset(pos)
-Shifts current `pos` property by substracting `offset` to mantain cursor and block's top left corner relative positions.
+Sets current `pos` property by substracting `offset` from `pos` argument to mantain cursor and block's top left corner relative positions.
 ## self_draw(frame)
 Draws block in given `frame`, with top left corner position equal to current `pos` property value.
 ## handle_motion(pos)
