@@ -16,11 +16,23 @@ Takes `file_name`. Constructor method, loads dictionary which represents level a
 ## reload_level() 
 Method used to reload level to state given in file.
 
+## reload_simulation()
+Method used to reload level to state before starting last simulation. If simulation is inactive, nothing happens.
+
+## backup_board()
+Mehtod used to make current `board` state backup. Backup includes only block placement.
+
+## reload_board()
+Mehtod used to restore `board` to state stored in board_backup.
+
 ## convert_board()
 Method used to set `board` to board that is represented by `block_placement`.
 
 ## convert_snakes()
 Method used to set `snakes` to list of snakes that are represented by `snake_data`.
+
+## convert_available_blocks()
+Method used to set `self_available_blocks` to list of `engine.Block` objects. Those are blocks that player can use.
 
 ## is_any_alive()
 Method used to check if any snake is alive. Returns True if so, False otherwise.
@@ -33,3 +45,6 @@ Method used to update `snake_pointer` attribute to next snake who is alive.
 
 ## self_draw(frame)
 Method used to draw `board` in `frame`. 
+
+## get_board()
+Getter for 'board' attribute
