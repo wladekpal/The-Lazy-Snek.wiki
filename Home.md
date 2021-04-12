@@ -1,6 +1,7 @@
 # Welcome to the The-Lazy-Snek wiki!
 ## [[Project schedule | Schedule (Harmonogram)]]
 ## [[Project Vision | Wizja]]
+## [[Non-functional requirements || Non-functional requirements]]
 ## Documentation
 * ### [[engine module documentation | Engine documentation ]]
     * [[engine.blocks | engine.blocks documentation]]
