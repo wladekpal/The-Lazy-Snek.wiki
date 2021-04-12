@@ -14,6 +14,8 @@
     * [[gameplay.button| gameplay.button documentation]]
     * [[gameplay.level_view | gameplay.level_view documentation]]
     * [[gameplay.simulation | gameplay.simulation documentation]]
+    * [[gameplay.items_frame | gameplay.items_frame documentation]]
+    * [[gameplay.item | gameplay.item documentation]]
 * [[Level representation | Level representation]]
 * [[UI in level visualization | Visualization]]
 
