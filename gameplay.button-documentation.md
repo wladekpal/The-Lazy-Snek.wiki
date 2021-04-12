@@ -52,3 +52,17 @@ Button responsible for playing, pausing or resuming level simulation when clicke
 Sets `primary_texture` value to `texture` and `secondary_texture` value to `secondary_texture`. Other properties are set same as in gameplay.button.Button constructor.
 ## self_draw(frame, position, side_length).
 Checks current simulation state and switches `texture` to correspond to current button role. After that, executes same method of `gameplay.button.Button` class.
+
+
+***
+
+
+# gameplay.button.StepByStepButton
+Button responsible for making one step in simulation. Has two additional properties: `primary_texture` and `secondary_texture`, which are used to switch button texture depending on actual game state. Inherits from `gameplay.button.Button`.
+## Additional properties:
+* primary_texture - `pygame.image` type object displayed when game state is `PAUSED`.
+* secondary_texture - `pygame.image` type object displayed when game state is `RUNNING` or `INACTIVE`.
+## StepByStepButton(simulation, texture, secondary_texture)
+Sets `primary_texture` value to `texture` and `secondary_texture` value to `secondary_texture`. Other properties are set same as in gameplay.button.Button constructor.
+## self_draw(frame, position, side_length).
+Checks current simulation state and switches `texture` to correspond to current button role. After that, executes same method of `gameplay.button.Button` class.
