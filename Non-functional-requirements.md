@@ -1,4 +1,4 @@
-# Nonfunctional requirements
+# Non-functional requirements
 
 ## Understandability
 * Goals in each level should be easily understandable and clear.
