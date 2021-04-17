@@ -58,11 +58,19 @@ Wall inherits from `engine.blocks.Convex` class and represents an immovable obje
 ***
 
 # engine.blocks.TurnLeft
-TurnLeft class inherits from `engine.blocks.Flat` is changes the snake direction to make it turn left.
+TurnLeft class inherits from `engine.blocks.Flat` it changes the snake direction to make it turn left.
 * `interact_with_snake(snake)` - This methods changes snake's direction to the left of the current one.
 
 ***
 
 # engine.blocks.TurnRight
-TurnRight class inherits from `engine.blocks.Flat` is changes the snake direction to make it turn right.
+TurnRight class inherits from `engine.blocks.Flat` it changes the snake direction to make it turn right.
 * `interact_with_snake(snake)` - This methods changes snake's direction to the right of the current one.
+
+***
+# engine.blocks.Box
+Box class inherits from `engine.blocks.Convex` it represents a pushable convex object. Box can be pushed in direction only when there is no convex object in this direction, or there is convex object that can be pushed. If box enters snake the snake is destroyed. If snake tries to psuh box that cannot be pushed it is destroyed.
+# `check_move(direction)` - This method check whether box can move in given direction.
+# `move(direction)` - This method performs move of box in given direction. It informs field it is on, that the box leaves.
+# `interact_with_snake(snake)` - This method checks whether box can be pushed by given snake. If it can it is moved, else the snake is destroyed.
+# `check_snake_move(snake)` - This method checks whether snake can push this block in snake's direction
