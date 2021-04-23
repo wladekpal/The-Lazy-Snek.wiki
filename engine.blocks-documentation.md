@@ -73,9 +73,17 @@ Box class inherits from `engine.blocks.Convex` it represents a pushable convex o
 * `check_move(direction)` - This method check whether box can move in given direction.
 * `move(direction)` - This method performs move of box in given direction. It informs field it is on, that the box leaves.
 * `interact_with_snake(snake)` - This method checks whether box can be pushed by given snake. If it can it is moved, else the snake is destroyed.
-* `check_snake_move(snake)` - This method checks whether snake can push this block in snake's direction
+* `check_snake_move(snake)` - This method checks whether snake can push this block in snake's direction.
 
 ***
 # engine.blocks.Spikes
 Spikes class inherits from `engine.blocks.Flat` it represents a spikes block, that destroys any snake that enters. Spikes have no effect on convex blocks that are pushed on them.
 * `interact_with_snake(snake)` - This method is called when Snake enters spikes it calls `destroy()` method of snake.
+
+***
+# engine.blocks.Skull
+Skull inherits from `engine.blocks.Convex` it represents a consumable item that destroys any snake that consumes it. In this process Skull is destroyed. Skull can be pushed by other convex objects.
+* `check_move(direction)` - This method check whether skull can move in given direction.
+* `move(direction)` - This method performs move of skull in given direction. It informs field it is on, that the skull leaves.
+* `interact_with_snake(snake)` - This method destroys snake that enters skull and skull itself.
+* `check_snake_move(snake)` - Snake can always enter skull (although snake will be destroyed by entering), so this method always return `True`.
