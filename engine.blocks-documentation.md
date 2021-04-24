@@ -94,4 +94,12 @@ Apple inherits from `engine.blocks.Convex` it represents a consumable item that 
 * `check_move(direction)` - This method check whether apple can move in given direction.
 * `move(direction)` - This method performs move of apple in given direction. It informs field it is on, that the apple leaves.
 * `interact_with_snake(snake)` - This method destroyes apple itself (snake already is informed about growth from call to `check_snake_move()`).
-* `check_snake_move(snake)` - This method first informs snake, that it will grow in the next move, then since snake can allways enter apple it return true.
+* `check_snake_move(snake)` - This method first informs snake, that it will grow in the next move, by calling `snake.grow()`, then since snake can allways enter apple it returns true.
+
+***
+# engine.blocks.Infinity_tail
+Infinity_tail inhertis from `engine.blocks.Convex` it represents a consumable item that makes snake grow infinitely. In this process Infinity_tail block is destroyed. Infinity_tail block can be pushed by other convex objects.
+* `check_move(direction)` - This method check whether Infinity_tail can move in given direction.
+* `move(direction)` - This method performs move of Infinity_tail in given direction. It informs field it is on, that the Infinity_tail leaves.
+* `interact_with_snake(snake)` - This method destroyes Infinity_tail itself (snake already is informed about infinite growth from call to `check_snake_move()`).
+* `check_snake_move(snake)` - This method first informs snake, that it will grow infinitely in the next move, by calling `snake.enable_infinite_grow()`, then since snake can allways enter Infinite_tail it returns true.
