@@ -38,4 +38,7 @@ Method used to ensure, that snake will grow at every move, until it's death. The
 Methods used to inform snake, that it has to be destroyed. Snake removes itself from all the occupied `Field` objects and sets `is_alive` attribute to `False`.
 
 ## interact_with_snake(other_snake)
-Method used to handle snake collision. Snake is informed, that `other_snake` colided with it. If the snakes heads colided both are destroyed, otherwise only `other_snake` is destroyed. 
+Method used to handle snake collision. Snake is informed, that `other_snake` colided with it. If the snakes heads colided both are destroyed, otherwise only `other_snake` is destroyed.
+
+## reverse()
+Method used to reverse snake. This method reverses the list of segments  as well as the direction of the snake.
