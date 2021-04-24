@@ -3,6 +3,7 @@ Snake class keeps track of snake location, state and provides interface for inte
 ## Properties:
 * `is_alive` - Boolean value informing about snake state.
 * `grow_at_next_move` - Boolean value informing whether snake should grow during the next move sequence.
+* `infinite_grow` - Boolean value informing whether snake sould grow at every subsequent move.
 * `segments` - list of coordinate pairs holding snake segments location. First segment on list is tail, last is the head.
 * `color` - string value holding snake color, snake textures will depend on this value.
 * `direction` - `engine.direction.Direction` object holding snake's head orientation.
@@ -28,7 +29,10 @@ Method used to draw given segment on `pygame.frame` object. It takes pygame fram
 Method used to move the snake according to `direction` attribute. The method first checks whether the `engine.field.Field` can be moved to, if not snake is destroyed. Then snake segments are moved, and if `grow_at_next_move` attribute is set to `True` the snake grows. Finally snake informs `Field`, about the move.
 
 ## grow() 
-Methods used to ensure, that snake will grow at next move. The `grow_at_next_move` attribute is set to `True`.
+Method used to ensure, that snake will grow at next move. The `grow_at_next_move` attribute is set to `True`.
+
+## enable_infinite_grow()
+Method used to ensure, that snake will grow at every move, until it's death. The `infinite_grow` attribute is set to `True`.
 
 ## destroy()
 Methods used to inform snake, that it has to be destroyed. Snake removes itself from all the occupied `Field` objects and sets `is_alive` attribute to `False`.
