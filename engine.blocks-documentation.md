@@ -87,3 +87,11 @@ Skull inherits from `engine.blocks.Convex` it represents a consumable item that 
 * `move(direction)` - This method performs move of skull in given direction. It informs field it is on, that the skull leaves.
 * `interact_with_snake(snake)` - This method destroys snake that enters skull and skull itself.
 * `check_snake_move(snake)` - Snake can always enter skull (although snake will be destroyed by entering), so this method always return `True`.
+
+***
+# engine.blocks.Apple
+Apple inherits from `engine.blocks.Convex` it represents a consumable item that makes snake grow once. In this process Apple is destroyed. Apple can be pushed by other convex objects.
+* `check_move(direction)` - This method check whether apple can move in given direction.
+* `move(direction)` - This method performs move of apple in given direction. It informs field it is on, that the apple leaves.
+* `interact_with_snake(snake)` - This method destroyes apple itself (snake already is informed about growth from call to `check_snake_move()`).
+* `check_snake_move(snake)` - This method first informs snake, that it will grow in the next move, then since snake can allways enter apple it return true.
