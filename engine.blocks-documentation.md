@@ -36,6 +36,12 @@ Abstract class inheriting from `engine.blocks.Block`. Represents flat block that
 Abstract method. Implementation should modify `convex` in a way block's mechanics would interract with any convex block entering field the flat block is placed on.
 * `convex` - `engine.blocks.Convex` type object modified by interraction with flat block.
 
+## `check_move(direction)`
+This method is used to check whether a convex block coming from direction `direction` can enter flat block. Most flat blocks can always be entered by convex, so this returns `True`.
+
+## `check_snake_move(snake)`
+This method is used to check whether a snake can enter flat block. Most flat blocks can always be entered by snake, so this returns `True`.
+
 ***
 
 # engine.blocks.Convex
@@ -108,3 +114,9 @@ Infinity_tail inhertis from `engine.blocks.Convex` it represents a consumable it
 # engine.blocks.Reverse
 Reverse inherits from `engine.blocks.Flat` it represenets a block that reverses snake and has no effect on other blocks.
 * `interact_with_snake(snake)` - This method calls `snake.reverse()` on snake that enters Reverse block.
+
+***
+# engine.blocks.VeniceBlock
+Venice block inherits from `engine.blocks.Flat` it represents a block that can be entered by convex or snake only from one side. In constructor it takes the direction it faces.
+* `check_move(direction)` - This method is used to check whether a convex coming from `direction` can enter Venice block.
+* `check_snake_move(snake)` - This methodis used to check whether a snake can enter Venice block.
