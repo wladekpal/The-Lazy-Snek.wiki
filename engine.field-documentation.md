@@ -52,7 +52,7 @@ Otherwise, if there was convex on field, it interacts with convex that entered.
 If there was flat on field, it interacts with convex that entered.
 Method also updates `convex_layer` attribute, and sets convex's `field` attribute.
 
-## convex_left()
+## convex_left(direction)
 Method used to remove convex from field after it left by being moved.
 
 ## remove_convex()
