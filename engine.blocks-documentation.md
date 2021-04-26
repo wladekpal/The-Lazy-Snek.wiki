@@ -120,3 +120,19 @@ Reverse inherits from `engine.blocks.Flat` it represenets a block that reverses 
 Venice block inherits from `engine.blocks.Flat` it represents a block that can be entered by convex or snake only from one side. In constructor it takes the direction it faces.
 * `check_move(direction)` - This method is used to check whether a convex coming from `direction` can enter Venice block.
 * `check_snake_move(snake)` - This methodis used to check whether a snake can enter Venice block.
+
+***
+# engine.blocks.Key
+Key inherits from `engine.blocks.Convex` it represents a consumable item that makes snake open doors. In this process Key is destroyed. Key can be pushed by other convex objects.
+* `check_move(direction)` - This method check whether key can move in given direction.
+* `move(direction)` - This method performs move of key in given direction. It informs field it is on, that the key leaves.
+* `interact_with_snake(snake)` - This method destroyes keyitself (snake already is informed about having key with `get_key()`).
+* `check_snake_move(snake)` - This method first informs snake, that it will have key, by calling `snake.get_key()`, then since snake can allways enter key it returns true.
+
+***
+# engine.blocks.Door
+Door inherits from `engine.blocks.Convex` it represents a block that can be opened by a key.
+* `check_move(direction)` - This method check whether door can move in given direction.
+* `move(direction)` - This method raises DoorInteractionError.
+* `interact_with_snake(snake)` - This method checks if snake has a key. It destroys snake if it has no key. It destroys itself if snake has key.
+* `check_snake_move(snake)` - This method lets snake enter.
