@@ -1,1 +1,1 @@
-[[ images/level_view.png ]]
+[[ images/logical_view.png ]]
