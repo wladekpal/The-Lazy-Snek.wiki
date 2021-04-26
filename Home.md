@@ -11,7 +11,7 @@
     * [[engine.level | engine.level documentation]]
     * [[engine.snake | engine.snake documentation]]
     * [[engine.board | engine.board documentation]]
-    * [[engine.id_parser| engine.id_parserdocumentation]]
+    * [[engine.id_parser| engine.id_parser documentation]]
 * ### [[display module documentation | Display documentation]]
     * [[display.button| display.button documentation]]
     * [[display.level_view | display.level_view documentation]]
