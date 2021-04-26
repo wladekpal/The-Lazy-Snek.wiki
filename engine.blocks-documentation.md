@@ -150,3 +150,11 @@ Dye block is a consumable block that changes the color of a snake that consumes 
 * `move(direction)` - This method moves Dye in given direction.
 * `interact with snake(snake)` - This method destroys block itself, since the snake is already informed of color change by calling `check_snake_enter` method.
 * `check_snake_move(snake)` - This methods is called, when snake tries to enter dye block. It always returns `True` and informs snake to check color.
+
+***
+# engine.blocks.Timer
+Timer class is a consumable block that makes snake miss it's next move. It can be moved by other convex blocks.
+* `check_move(direction)` - This method checks whether a convex block can move on this block.
+* `move(direction)` - This method moves Timer in given direction.
+* `interact with snake(snake)` - This method destroys block itself, it also informs snake it has to miss it's next turn by calling `snake.wait()` method.
+* `check_snake_move(snake)` - This methods is called, when snake tries to enter timer block. It always returns `True`.
