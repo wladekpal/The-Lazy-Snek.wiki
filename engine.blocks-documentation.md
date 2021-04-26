@@ -124,7 +124,7 @@ Venice block inherits from `engine.blocks.Flat` it represents a block that can b
 ***
 # engine.blocks.Key
 Key inherits from `engine.blocks.Convex` it represents a consumable item that makes snake open doors. In this process Key is destroyed. Key can be pushed by other convex objects.
-* `check_move(direction)` - This method check whether key can move in given direction.
+* `check_move(direction)` - This method check whether convex can enter Key block.
 * `move(direction)` - This method performs move of key in given direction. It informs field it is on, that the key leaves.
 * `interact_with_snake(snake)` - This method destroyes keyitself (snake already is informed about having key with `get_key()`).
 * `check_snake_move(snake)` - This method first informs snake, that it will have key, by calling `snake.get_key()`, then since snake can allways enter key it returns true.
@@ -132,7 +132,21 @@ Key inherits from `engine.blocks.Convex` it represents a consumable item that ma
 ***
 # engine.blocks.Door
 Door inherits from `engine.blocks.Convex` it represents a block that can be opened by a key.
-* `check_move(direction)` - This method check whether door can move in given direction.
-* `move(direction)` - This method raises DoorInteractionError.
+* `check_move(direction)` - This method is called before some convex block enters a door. Since no convex can enter block it is always returns `False`.
+* `move(direction)` - This method raises `engine.blocks.DoorInteractionError`, since door cannot be moved by any means.
 * `interact_with_snake(snake)` - This method checks if snake has a key. It destroys snake if it has no key. It destroys itself if snake has key.
 * `check_snake_move(snake)` - This method lets snake enter.
+
+***
+# engine.blocks.Finish
+Finish block inherits from `engine.blocks.Flat` it represents a block that, when reached by the snake in it's color makes the snake change it's state to finished. Finishe block has no effects on other entities moving over it.
+* constructor - Finish block takes one additional argument in constructor, that is it's color.
+* `interact_with_snake(snake)` - If given snake is in the same color as the Finish block it calls `snake.finish()` method.
+
+***
+# engine.blocks.Dye
+Dye block is a consumable block that changes the color of a snake that consumes it. It can be moved by other convex blocks. If snake collects the dye in it's color the dye is consumed, but it has no effect on snake.
+* `check_move(direction)` - This method checks whether a convex block can move on this block.
+* `move(direction)` - This method moves Dye in given direction.
+* `interact with snake(snake)` - This method destroys block itself, since the snake is already informed of color change by calling `check_snake_enter` method.
+* `check_snake_move(snake)` - This methods is called, when snake tries to enter dye block. It always returns `True` and informs snake to check color.
