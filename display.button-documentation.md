@@ -1,4 +1,4 @@
-# gameplay.button.Button
+# display.button.Button
 Button is an abstract class representing buttons displayed on level window and used to control level simulation.
 ## Properties
 * `simulation` - `gameply.simulation.Simulation` type object that is simulation controlled by button.
