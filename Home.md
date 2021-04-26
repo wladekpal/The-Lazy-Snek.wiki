@@ -2,6 +2,9 @@
 ## [[Project schedule | Schedule (Harmonogram)]]
 ## [[Project Vision | Wizja]]
 ## [[Non functional requirements | Non functional requirements]]
+## Architecture
+* [[Logical view | Logical view]]
+* [[Development view | Development view]]
 ## Documentation
 * ### [[engine module documentation | Engine documentation ]]
     * [[engine.blocks | engine.blocks documentation]]
