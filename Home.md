@@ -11,7 +11,7 @@
     * [[engine.level | engine.level documentation]]
     * [[engine.snake | engine.snake documentation]]
     * [[engine.board | engine.board documentation]]
-* ### [[gameplay module documentation | Gameplay documentation]]
+* ### [[display module documentation | Display documentation]]
     * [[gameplay.button| gameplay.button documentation]]
     * [[gameplay.level_view | gameplay.level_view documentation]]
     * [[gameplay.simulation | gameplay.simulation documentation]]
