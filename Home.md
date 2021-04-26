@@ -12,7 +12,7 @@
     * [[engine.snake | engine.snake documentation]]
     * [[engine.board | engine.board documentation]]
 * ### [[display module documentation | Display documentation]]
-    * [[display.button| gameplay.button documentation]]
+    * [[display.button| display.button documentation]]
     * [[display.level_view | display.level_view documentation]]
     * [[display.simulation | display.simulation documentation]]
     * [[display.items_frame | display.items_frame documentation]]
