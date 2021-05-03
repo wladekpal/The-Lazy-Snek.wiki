@@ -6,4 +6,4 @@
 6.	Reverse block – adding another simple movement controlling block, so players can have more possibilities of movement control in levels with more complex mechanics for better use of their potential
 7.	Doors + key – simple and intuitive example showing that some mechanics may need interactions between more than one block.
 8.	Dyes – to make more possibilities for usage of colored finish blocks.
-9.	Timer, Venice block, Hole, Tunnel, teleport – most complex mechanics which should be added after every other block. It’s important to place only one of them in single level when added for the first time to avoid confusing players.
+9.	Timer, Venice block, Hole, Tunnel, Teleport – most complex mechanics which should be added after every other block. It’s important to place only one of them in single level when added for the first time to avoid confusing players.
