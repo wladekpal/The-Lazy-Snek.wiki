@@ -14,6 +14,6 @@ Checks whether given position `pos` on application window overlaps with frame an
 ## get_relative_pos(self, pos):
 Takes `pos`, wchich is position on application frame. Returns same position, but sets coordinates relatively to frame's surface, where (0, 0) point is frame's top left corner instead of application window's top left corner.
 ## handle_click(pos, active_tool, active_id, editor_container)
-Handles right_click event on frame's area, where `pos` is position where frame was clicked, `active_tool` is `EditorTool` value indicating level editor tool that is currently active, `active_id` is id of field or block currently focused in all blocks available in game frame (see [[engine.id_parser| engine.id_parser documentation]]) and `editor_container` is wrapper for currently created level (see [[display.editor_container|display.editor_container documentation]])
+Handles right_click event on frame's area, where `pos` is position where frame was clicked, `active_tool` is `EditorTool` value indicating level editor tool that is currently active, `active_id` is id of field or block currently focused in all blocks available in game frame (see [[engine.id_parser| engine.id_parser documentation]]) and `editor_container` is wrapper for currently created level (see [[engine.editor_container|engine.editor_container documentation]])
 ## refresh()
 Updates frame's displayed content.
