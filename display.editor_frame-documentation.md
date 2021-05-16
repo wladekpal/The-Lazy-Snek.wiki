@@ -17,3 +17,14 @@ Takes `pos`, wchich is position on application frame. Returns same position, but
 Handles right_click event on frame's area, where `pos` is position where frame was clicked, `active_tool` is `EditorTool` value indicating level editor tool that is currently active, `active_id` is id of field or block currently focused in all blocks available in game frame (see [[engine.id_parser| engine.id_parser documentation]]) and `editor_container` is wrapper for currently created level (see [[engine.editor_container|engine.editor_container documentation]])
 ## refresh()
 Updates frame's displayed content.
+
+# EditorTool
+Enum type for all tools available in level editor.
+## Values
+* `ADD_BLOCK` - tool for adding blocks and fields to level board
+* `ERASE` - tool for erasing blocks, fields and snakes from level board and blocks from frame with all blocks available in level
+* `SNAKE_CREATOR` - tool for adding snake to level board and extending it
+* `SNAKE_CHANGE_COLOR` - tool for changing snake color
+* `SNAKE_ROTATE_HEAD` - tool for rotating snake head
+* `TELEPORT_LINKER` - tool for linking teleport entrance and exit
+* `ADD_TO_LEVEL` - tool for adding blocks to collection of blocks available in level in side pane (blocks used to solve level)
