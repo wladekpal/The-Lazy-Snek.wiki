@@ -23,6 +23,8 @@
     * [[display.item | display.item documentation]]
     * [[display.view_controller | display.view_controller documentation]]
     * [[display.menu_view | display.menu_view documentation]]
+    * [[display.editor_view| display.editor_viewdocumentation]]
+    * [[display.editor_frame| display.editor_framedocumentation]]
 
 * [[Level representation | Level representation]]
 * [[UI in level visualization | Visualization]]
