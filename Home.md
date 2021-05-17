@@ -25,6 +25,7 @@
     * [[display.items_frame | display.items_frame documentation]]
     * [[display.level_view | display.level_view documentation]]
     * [[display.menu_view | display.menu_view documentation]]
+    * [[display.nontools_frame | display.nontools_frame documentation]]
     * [[display.simulation | display.simulation documentation]]
     * [[display.view_controller | display.view_controller documentation]]
 
