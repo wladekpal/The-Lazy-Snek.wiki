@@ -10,6 +10,7 @@
     * [[engine.blocks | engine.blocks documentation]]
     * [[engine.board | engine.board documentation]]
     * [[engine.direction | engine.direction documentation]]
+    * [[engine.editor_container | engine.editor_container documentation]]
     * [[engine.field | engine.field documentation]]
     * [[engine.hole | engine.hole documentation]]
     * [[engine.id_parser| engine.id_parser documentation]]
