@@ -11,6 +11,7 @@
     * [[engine.board | engine.board documentation]]
     * [[engine.direction | engine.direction documentation]]
     * [[engine.field | engine.field documentation]]
+    * [[engine.hole | engine.hole documentation]]
     * [[engine.id_parser| engine.id_parser documentation]]
     * [[engine.level | engine.level documentation]]
     * [[engine.snake | engine.snake documentation]]
