@@ -29,6 +29,7 @@
     * [[display.menu_view | display.menu_view documentation]]
     * [[display.nontools_frame | display.nontools_frame documentation]]
     * [[display.simulation | display.simulation documentation]]
+    * [[display.tools_frame | display.tools_frame documentation]]
     * [[display.view_controller | display.view_controller documentation]]
 
 * [[Level representation | Level representation]]
