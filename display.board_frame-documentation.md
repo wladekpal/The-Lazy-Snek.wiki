@@ -21,3 +21,9 @@ Used to change color of the clicked snake.
 
 ## handle_teleport_linker_tool_click(self, pos, active_id, editor_container)
 Used to connect selected teleports.
+
+## handle_click
+Depending on which tool is selected class executes on of the functions.
+
+## refresh
+Draw the created board of the level.
