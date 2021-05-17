@@ -26,6 +26,7 @@
     * [[display.editor_view| display.editor_view documentation]]
     * [[display.editor_frame| display.editor_frame documentation]]
     * [[display.editor_size_view| display.editor_size_view documentation]]
+    * [[display.board_frame| display.board_frame documentation]]
 
 * [[Level representation | Level representation]]
 * [[UI in level visualization | Visualization]]
