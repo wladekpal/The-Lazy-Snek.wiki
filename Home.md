@@ -36,6 +36,7 @@
 * [[Level representation | Level representation]]
 * [[UI in level visualization | Visualization]]
 * [[Order of introducing blocks to players in base levels | Order of introducing blocks to players in base levels]]
+* [[Presentation | the_lazy_snek_presentation.pdf]]
 
 
 
